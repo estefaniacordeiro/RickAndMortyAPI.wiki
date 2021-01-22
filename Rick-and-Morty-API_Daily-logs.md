@@ -3,7 +3,7 @@ DAY 1:
 * Pill analysis.
 * Investigation of the API and AXIOS.
 * Organization of work by creating a kanban on github with its issues.
-* Download a gif for the background and a image for the title. This image get its pallete of colors in https://imagecolorpicker.com/.
+* Download a gif for the background and a image for the title. I get the pallete of colors of image in https://imagecolorpicker.com/.
 * Issues that have been completed: 
     1. HTML and CSS basics.
     2. Request to API: Get weather of a city.
