@@ -1,1 +1,0 @@
-![View 1](D:\ECB\EMPRESAS\20_21_Assembler School\Recursos\Pills\20210121_[P][5] Rick and Morty API\Views)
